@@ -8,6 +8,7 @@ import {
   CreditCard,
   BarChart3,
 } from "lucide-react";
+import image from "../assets/BH.png"
 
 export function LandingPage({ onGetStarted }) {
   return (
@@ -16,7 +17,8 @@ export function LandingPage({ onGetStarted }) {
       <div className="container mx-auto px-4 py-12 sm:py-16">
         <div className="text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-blue-100 text-blue-700 px-3 py-1.5 rounded-full mb-4 sm:mb-6">
-            <Shield className="w-4 h-4" />
+            {/* <Shield className="w-4 h-4" /> */}
+            <img src={image}  alt="" className="w-20" />
             <span className="text-sm font-medium">Your Data, Your Control</span>
           </div>
 
